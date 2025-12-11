@@ -25,8 +25,5 @@ This project focuses on customer segmentation using various analytics and visual
 - **Jupyter Notebook**: For exploratory data analysis.
 - **SQL**: To query and prepare data.
 
-## Getting Started
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/yourusername/Customer-Segmentation-Project.git
+
 
